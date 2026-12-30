@@ -1,0 +1,21 @@
+# 运行时记忆数据（含个人内容，不要提交）
+memory.json
+索引.md
+记忆.md
+成长.md
+记忆状态.json
+存档/
+*.lock
+导入记忆.txt
+!seed/记忆.md
+!seed/成长.md
+
+# 本地配置与缓存
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.pyc
+.DS_Store
+Thumbs.db
