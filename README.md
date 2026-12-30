@@ -1,14 +1,14 @@
+[README.md](https://github.com/user-attachments/files/37020159/README.md)
 # 栗弥记忆库 · AstrBot 插件
 
-> 开源说明：本仓库为脱敏后的插件源码，seed/ 仅含格式示例，真实个人记忆不会随仓库发布；首次启动请按下方说明配置自己的 memory_dir。
+> 开源说明：本仓库为插件源码，seed/ 仅含格式示例，真实个人记忆不会随仓库发布；首次启动请按下方说明配置自己的 memory_dir。
 >
-> 觉得好用？[点亮 Star](https://github.com/GuiMu0217/astrbot_plugin_kurimi_memory) 支持一下；AstrBot 后台插件的「点亮 Star」页面也可一键直达仓库。
 
 把 QQ 机器人接进一份本地 Markdown 记忆库，让她和主人共用同一份记忆。
 
 ## 三层结构
 
-照群友那套「主库 / 副库」的思路做的，但检索放在本地，不额外调模型：
+用「主库 / 副库」的思路做的，但检索放在本地，不额外调模型：
 
 | 层 | 文件 | 大小 | 什么时候进 prompt |
 | --- | --- | --- | --- |
